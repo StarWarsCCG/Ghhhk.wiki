@@ -7,10 +7,10 @@ The endpoint `/api/decks/submit` accepts `POST` data in the form of a JSON docum
         "is_light_side": true,
         "is_public": true,
         "cards": [
-            { "id": 15, "deck_count": 1, "start_count": 0 },
-            { "id": 200, "deck_count": 1, "start_count": 0 },
-            { "id": 438, "deck_count": 2, "start_count": 0 },
-            { "id": 505, "deck_count": 1, "start_count": 0 }
+            { "card_id": 15, "deck_count": 1, "start_count": 0 },
+            { "card_id": 200, "deck_count": 1, "start_count": 0 },
+            { "card_id": 438, "deck_count": 2, "start_count": 0 },
+            { "card_id": 505, "deck_count": 1, "start_count": 0 }
             ]
     }
 
@@ -24,10 +24,10 @@ If an existing deck is being edited, the deck ID is included.
         "is_light_side": true,
         "is_public": true,
         "cards": [
-            { "id": 15, "deck_count": 1, "start_count": 0 },
-            { "id": 200, "deck_count": 1, "start_count": 0 },
-            { "id": 438, "deck_count": 1, "start_count": 0 },
-            { "id": 679, "deck_count": 2, "start_count": 0 }
+            { "card_id": 15, "deck_count": 1, "start_count": 0 },
+            { "card_id": 200, "deck_count": 1, "start_count": 0 },
+            { "card_id": 438, "deck_count": 1, "start_count": 0 },
+            { "card_id": 679, "deck_count": 2, "start_count": 0 }
             ]
     }
 
