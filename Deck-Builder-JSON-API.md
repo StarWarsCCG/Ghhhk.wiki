@@ -30,3 +30,11 @@ If an existing deck is being edited, the player ID is included.
             { "id": 679, "deck_count": 2, "start_count": 0 }
             ]
     }
+
+Deck updates use SQL transactions to simplify the process and ensure that the entire update succeeds or fails as a whole.
+
+    BEGIN TRANSACTION
+    UPDATE decks SET ... WHERE deck_id = 78;
+    DELETE FROM deck_cards WHERE deck_id = 78;
+    INSERT INTO deck_cards ...;
+    COMMIT
