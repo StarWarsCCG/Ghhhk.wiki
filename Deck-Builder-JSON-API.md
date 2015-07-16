@@ -1,4 +1,4 @@
-If a new deck is being submitted, the player ID is omitted.
+The endpoint `/api/decks/submit` accepts `POST` data in the form of a JSON document. If a new deck is being submitted, the player ID is omitted.
 
     {
         "name": "Jawa X-Wings of DOOM",
@@ -38,3 +38,5 @@ Deck updates use SQL transactions to simplify the process and ensure that the en
     DELETE FROM deck_cards WHERE deck_id = 78;
     INSERT INTO deck_cards ...;
     COMMIT
+
+If the transaction succeeds, it returns status `200`; otherwise it returns status `500`.
