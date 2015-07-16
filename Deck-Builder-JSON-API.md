@@ -39,4 +39,15 @@ Deck updates use SQL transactions to simplify the process and ensure that the en
     INSERT INTO deck_cards ...;
     COMMIT
 
-If the transaction succeeds, it returns status `200`; otherwise it returns status `500` and performs a rollback.
+If the transaction succeeds, it returns status `200`; otherwise it returns status `500` and performs a rollback. If the deck ID is included and the card list omitted, it only updates the deck meta data; no cards are added or removed.
+
+    {
+        "deck_id": 78,
+        "name": "Jawa X-Wings of DOOM",
+        "description": "This deck has never lost... because I never use it.",
+        "strategy": "Deploy Jawas into X-wings. What else?",
+        "is_light_side": true,
+        "is_public": true
+    }
+
+Only an `UPDATE` statement to the deck table is necessary.
